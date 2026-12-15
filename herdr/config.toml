@@ -2,9 +2,10 @@ onboarding = false
 
 [theme]
 # Matches nvim (tokyonight-night) and the Tokyo Compact terminal profile
-name = "tokyo-night"
+name = "tokyo-night-day"
 
 # Keybindings mirroring tmux (see ~/.config/tmux/tmux.reset.conf)
+auto_switch = false
 [keys]
 prefix = "ctrl+a"
 
