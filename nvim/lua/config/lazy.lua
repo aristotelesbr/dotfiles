@@ -23,7 +23,7 @@ require("lazy").setup({
     lazy = false,
     version = false,
   },
-  install = { colorscheme = { "NeoSolarized" } },
+  install = { colorscheme = { "github_light_default", "tokyonight" } },
   checker = {
     enabled = true,
     notify = false,
