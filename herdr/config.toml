@@ -1,7 +1,7 @@
 onboarding = false
 
 [theme]
-# Matches nvim (tokyonight-night) and the Tokyo Compact terminal profile
+# Matches nvim (github_light_default) and the GitHub Light terminal profile
 name = "tokyo-night-day"
 
 # Keybindings mirroring tmux (see ~/.config/tmux/tmux.reset.conf)
