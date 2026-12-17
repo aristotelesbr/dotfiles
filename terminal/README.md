@@ -4,7 +4,7 @@ Move the `starship.toml` file to `~/.config/starship.toml` to customize your Sta
 
 ## iTerm2 Profiles
 
-- `tokyo-compact-profile.json` — dark, compact profile using JetBrainsMono Nerd Font and a Tokyo Night palette
+- `tokyo-compact-profile.json` — light, compact profile using JetBrainsMono Nerd Font and a GitHub Light palette
 
 Import via iTerm2 → Preferences → Profiles → Other Actions ▾ → Import JSON Profiles...
 

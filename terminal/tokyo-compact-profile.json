@@ -3,122 +3,122 @@
   "ASCII Ligatures": false,
   "Ansi 0 Color": {
     "Color Space": "sRGB",
-    "Red Component": 0.1607843137254902,
-    "Green Component": 0.1803921568627451,
-    "Blue Component": 0.25882352941176473,
+    "Red Component": 0.1411764705882353,
+    "Green Component": 0.1607843137254902,
+    "Blue Component": 0.1803921568627451,
     "Alpha Component": 1
   },
   "Ansi 1 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.5568627450980392,
+    "Blue Component": 0.28627450980392155,
     "Color Space": "sRGB",
-    "Green Component": 0.4627450980392157,
-    "Red Component": 0.9686274509803922
+    "Green Component": 0.22745098039215686,
+    "Red Component": 0.8431372549019608
   },
   "Ansi 10 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.48627450980392156,
+    "Blue Component": 0.22745098039215686,
     "Color Space": "sRGB",
-    "Green Component": 0.9490196078431372,
-    "Red Component": 0.7254901960784313
+    "Green Component": 0.5254901960784314,
+    "Red Component": 0.13333333333333333
   },
   "Ansi 11 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.39215686274509803,
+    "Blue Component": 0.0,
     "Color Space": "sRGB",
-    "Green Component": 0.6196078431372549,
-    "Red Component": 1.0
+    "Green Component": 0.5333333333333333,
+    "Red Component": 0.6901960784313725
   },
   "Ansi 12 Color": {
     "Alpha Component": 1,
-    "Blue Component": 1.0,
+    "Blue Component": 0.7725490196078432,
     "Color Space": "sRGB",
-    "Green Component": 0.6509803921568628,
-    "Red Component": 0.49019607843137253
+    "Green Component": 0.3607843137254902,
+    "Red Component": 0.0
   },
   "Ansi 13 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9686274509803922,
+    "Blue Component": 0.6392156862745098,
     "Color Space": "sRGB",
-    "Green Component": 0.6039215686274509,
-    "Red Component": 0.7333333333333333
+    "Green Component": 0.19607843137254902,
+    "Red Component": 0.35294117647058826
   },
   "Ansi 14 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.8431372549019608,
+    "Blue Component": 0.6666666666666666,
     "Color Space": "sRGB",
-    "Green Component": 0.7254901960784313,
-    "Red Component": 0.050980392156862744
+    "Green Component": 0.5725490196078431,
+    "Red Component": 0.19215686274509805
   },
   "Ansi 15 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9607843137254902,
+    "Blue Component": 0.8549019607843137,
     "Color Space": "sRGB",
-    "Green Component": 0.792156862745098,
-    "Red Component": 0.7529411764705882
+    "Green Component": 0.8352941176470589,
+    "Red Component": 0.8196078431372549
   },
   "Ansi 2 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.41568627450980394,
+    "Blue Component": 0.27058823529411763,
     "Color Space": "sRGB",
-    "Green Component": 0.807843137254902,
-    "Red Component": 0.6196078431372549
+    "Green Component": 0.6549019607843137,
+    "Red Component": 0.1568627450980392
   },
   "Ansi 3 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.40784313725490196,
+    "Blue Component": 0.03529411764705882,
     "Color Space": "sRGB",
-    "Green Component": 0.6862745098039216,
-    "Red Component": 0.8784313725490196
+    "Green Component": 0.6705882352941176,
+    "Red Component": 0.8588235294117647
   },
   "Ansi 4 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9686274509803922,
+    "Blue Component": 0.8392156862745098,
     "Color Space": "sRGB",
-    "Green Component": 0.6352941176470588,
-    "Red Component": 0.47843137254901963
+    "Green Component": 0.4,
+    "Red Component": 0.011764705882352941
   },
   "Ansi 5 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9019607843137255,
+    "Blue Component": 0.6392156862745098,
     "Color Space": "sRGB",
-    "Green Component": 0.5568627450980392,
-    "Red Component": 0.6784313725490196
+    "Green Component": 0.19607843137254902,
+    "Red Component": 0.35294117647058826
   },
   "Ansi 6 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.6705882352941176,
+    "Blue Component": 0.7372549019607844,
     "Color Space": "sRGB",
-    "Green Component": 0.615686274509804,
-    "Red Component": 0.26666666666666666
+    "Green Component": 0.596078431372549,
+    "Red Component": 0.0196078431372549
   },
   "Ansi 7 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.8392156862745098,
+    "Blue Component": 0.49019607843137253,
     "Color Space": "sRGB",
-    "Green Component": 0.6941176470588235,
-    "Red Component": 0.6627450980392157
+    "Green Component": 0.45098039215686275,
+    "Red Component": 0.41568627450980394
   },
   "Ansi 8 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.40784313725490196,
+    "Blue Component": 0.6470588235294118,
     "Color Space": "sRGB",
-    "Green Component": 0.2823529411764706,
-    "Red Component": 0.2549019607843137
+    "Green Component": 0.615686274509804,
+    "Red Component": 0.5843137254901961
   },
   "Ansi 9 Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.5764705882352941,
+    "Blue Component": 0.19215686274509805,
     "Color Space": "sRGB",
-    "Green Component": 0.47843137254901963,
-    "Red Component": 1.0
+    "Green Component": 0.1411764705882353,
+    "Red Component": 0.796078431372549
   },
   "Background Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.14901960784313725,
+    "Blue Component": 1.0,
     "Color Space": "sRGB",
-    "Green Component": 0.10588235294117647,
-    "Red Component": 0.10196078431372549
+    "Green Component": 1.0,
+    "Red Component": 1.0
   },
   "Blinking Cursor": false,
   "Cursor Type": 0,
@@ -126,62 +126,62 @@
   "Blur Radius": 0.1,
   "Bold Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9607843137254902,
+    "Blue Component": 0.1803921568627451,
     "Color Space": "sRGB",
-    "Green Component": 0.792156862745098,
-    "Red Component": 0.7529411764705882
+    "Green Component": 0.1607843137254902,
+    "Red Component": 0.1411764705882353
   },
   "Cursor Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9607843137254902,
+    "Blue Component": 0.1803921568627451,
     "Color Space": "sRGB",
-    "Green Component": 0.792156862745098,
-    "Red Component": 0.7529411764705882
+    "Green Component": 0.1607843137254902,
+    "Red Component": 0.1411764705882353
   },
   "Cursor Text Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.14901960784313725,
+    "Blue Component": 1.0,
     "Color Space": "sRGB",
-    "Green Component": 0.10588235294117647,
-    "Red Component": 0.10196078431372549
+    "Green Component": 1.0,
+    "Red Component": 1.0
   },
-  "Description": "Compact dark terminal profile: JetBrainsMono Nerd Font, tight spacing, Tokyo Night palette",
+  "Description": "Compact light terminal profile: JetBrainsMono Nerd Font, tight spacing, GitHub Light palette",
   "Flashing Bell": false,
   "Foreground Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.8392156862745098,
+    "Blue Component": 0.1803921568627451,
     "Color Space": "sRGB",
-    "Green Component": 0.6941176470588235,
-    "Red Component": 0.6627450980392157
+    "Green Component": 0.1607843137254902,
+    "Red Component": 0.1411764705882353
   },
   "Guid": "5A8BFC9D-5C92-472A-9B1E-E2FF32E9B388",
   "Horizontal Spacing": 1.0,
-  "Minimum Contrast": 0.5,
+  "Minimum Contrast": 0,
   "Mouse Reporting": true,
-  "Name": "Tokyo Compact",
+  "Name": "GitHub Light Compact",
   "Non-ASCII Anti Aliased": true,
   "Non-ASCII Ligatures": false,
   "Normal Font": "JetBrainsMonoNF-Regular 19",
   "Scrollback Lines": 100000,
   "Selected Text Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.9607843137254902,
+    "Blue Component": 0.1803921568627451,
     "Color Space": "sRGB",
-    "Green Component": 0.792156862745098,
-    "Red Component": 0.7529411764705882
+    "Green Component": 0.1607843137254902,
+    "Red Component": 0.1411764705882353
   },
   "Selection Color": {
     "Alpha Component": 1,
-    "Blue Component": 0.25882352941176473,
+    "Blue Component": 1.0,
     "Color Space": "sRGB",
-    "Green Component": 0.1803921568627451,
-    "Red Component": 0.1607843137254902
+    "Green Component": 0.8823529411764706,
+    "Red Component": 0.7843137254901961
   },
   "Show Mark Indicators": false,
   "Silence Bell": true,
   "Terminal Type": "xterm-256color",
   "Thin Strokes": 3,
-  "Transparency": 0.032860652397053554,
+  "Transparency": 0,
   "Unlimited Scrollback": false,
   "Use Bold Font": true,
   "Use Bright Bold": true,
